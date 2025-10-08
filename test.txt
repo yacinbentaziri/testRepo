@@ -1,2 +1,4 @@
 add login
 fix login
+add get user profile endpoint
+fix: hide verificationCode and createdAt in getUserProfile in AuthRepository
